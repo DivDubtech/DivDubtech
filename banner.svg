@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="name detail">
+  <title id="name">Divyanshu Dubey</title>
+  <desc id="detail">Python developer working in data science and applied AI. A flowing wireframe illustrates a stream of data.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".28">
+      <stop stop-color="#0b1829"/><stop offset=".62" stop-color="#091221"/><stop offset="1" stop-color="#0c1c30"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#088390" stop-opacity=".3"/><stop offset="1" stop-color="#11628c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="605" y1="0" x2="1210" y2="0">
+      <stop stop-color="#3168ba" stop-opacity="0"/><stop offset=".22" stop-color="#498dff" stop-opacity=".65"/>
+      <stop offset=".52" stop-color="#4cdbc8"/><stop offset=".76" stop-color="#98ffde"/><stop offset="1" stop-color="#4d8cff" stop-opacity=".65"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#9adffa" opacity=".24"/></pattern>
+    <clipPath id="edge"><rect width="1200" height="300" rx="22"/></clipPath>
+    <path id="star" d="M0 -13 Q1 -1 13 0 Q1 1 0 13 Q-1 1 -13 0 Q-1 -1 0 -13" fill="#81ffe2"/>
+    <style>
+      .flow { stroke-dasharray: 2 11 66 940; animation: drift 10s linear infinite; }
+      .slow { animation-duration: 14s; animation-delay: -7s; }
+      .blink { animation: glow 4s ease-in-out infinite alternate; }
+      @keyframes drift { to { stroke-dashoffset: -1019; } }
+      @keyframes glow { from {opacity: .4} to {opacity: 1} }
+      @media (prefers-reduced-motion: reduce) { .flow,.blink { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <ellipse cx="962" cy="148" rx="389" ry="246" fill="url(#light)"/>
+    <rect x="650" width="550" height="300" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="1.25">
+      <path opacity="0.78" d="M600 183 C770 215 765 -95 914 102 S1086 328 1230 54"/>
+      <path opacity="0.76" d="M600 185 C770 211 765 -84 914 106 S1086 316 1230 59"/>
+      <path opacity="0.74" d="M600 187 C770 207 765 -73 914 110 S1086 304 1230 64"/>
+      <path opacity="0.73" d="M600 189 C770 203 765 -62 914 114 S1086 292 1230 69"/>
+      <path opacity="0.71" d="M600 191 C770 199 765 -51 914 118 S1086 280 1230 74"/>
+      <path opacity="0.69" d="M600 193 C770 195 765 -40 914 122 S1086 268 1230 79"/>
+      <path opacity="0.67" d="M600 195 C770 191 765 -29 914 126 S1086 256 1230 84"/>
+      <path opacity="0.65" d="M600 197 C770 187 765 -18 914 130 S1086 244 1230 89"/>
+      <path opacity="0.64" d="M600 199 C770 183 765 -7 914 134 S1086 232 1230 94"/>
+      <path opacity="0.62" d="M600 201 C770 179 765 4 914 138 S1086 220 1230 99"/>
+      <path opacity="0.60" d="M600 203 C770 175 765 15 914 142 S1086 208 1230 104"/>
+      <path opacity="0.58" d="M600 205 C770 171 765 26 914 146 S1086 196 1230 109"/>
+      <path opacity="0.57" d="M600 207 C770 167 765 37 914 150 S1086 184 1230 114"/>
+      <path opacity="0.55" d="M600 209 C770 163 765 48 914 154 S1086 172 1230 119"/>
+      <path opacity="0.53" d="M600 211 C770 159 765 59 914 158 S1086 160 1230 124"/>
+      <path opacity="0.51" d="M600 213 C770 155 765 70 914 162 S1086 148 1230 129"/>
+      <path opacity="0.49" d="M600 215 C770 151 765 81 914 166 S1086 136 1230 134"/>
+      <path opacity="0.48" d="M600 217 C770 147 765 92 914 170 S1086 124 1230 139"/>
+      <path opacity="0.46" d="M600 219 C770 143 765 103 914 174 S1086 112 1230 144"/>
+      <path opacity="0.44" d="M600 221 C770 139 765 114 914 178 S1086 100 1230 149"/>
+      <path opacity="0.46" d="M600 223 C770 135 765 125 914 182 S1086 88 1230 154"/>
+      <path opacity="0.48" d="M600 225 C770 131 765 136 914 186 S1086 76 1230 159"/>
+      <path opacity="0.49" d="M600 227 C770 127 765 147 914 190 S1086 64 1230 164"/>
+      <path opacity="0.51" d="M600 229 C770 123 765 158 914 194 S1086 52 1230 169"/>
+      <path opacity="0.53" d="M600 231 C770 119 765 169 914 198 S1086 40 1230 174"/>
+      <path opacity="0.55" d="M600 233 C770 115 765 180 914 202 S1086 28 1230 179"/>
+      <path opacity="0.57" d="M600 235 C770 111 765 191 914 206 S1086 16 1230 184"/>
+      <path opacity="0.58" d="M600 237 C770 107 765 202 914 210 S1086 4 1230 189"/>
+      <path opacity="0.60" d="M600 239 C770 103 765 213 914 214 S1086 -8 1230 194"/>
+      <path opacity="0.62" d="M600 241 C770 99 765 224 914 218 S1086 -20 1230 199"/>
+      <path opacity="0.64" d="M600 243 C770 95 765 235 914 222 S1086 -32 1230 204"/>
+      <path opacity="0.65" d="M600 245 C770 91 765 246 914 226 S1086 -44 1230 209"/>
+      <path opacity="0.67" d="M600 247 C770 87 765 257 914 230 S1086 -56 1230 214"/>
+      <path opacity="0.69" d="M600 249 C770 83 765 268 914 234 S1086 -68 1230 219"/>
+      <path opacity="0.71" d="M600 251 C770 79 765 279 914 238 S1086 -80 1230 224"/>
+      <path opacity="0.73" d="M600 253 C770 75 765 290 914 242 S1086 -92 1230 229"/>
+      <path opacity="0.74" d="M600 255 C770 71 765 301 914 246 S1086 -104 1230 234"/>
+      <path opacity="0.76" d="M600 257 C770 67 765 312 914 250 S1086 -116 1230 239"/>
+      <path opacity="0.78" d="M600 259 C770 63 765 323 914 254 S1086 -128 1230 244"/>
+    </g>
+    <g fill="none" stroke="#d3fff6" stroke-width="2.4" stroke-linecap="round">
+      <path class="flow" d="M600 183 C770 215 765 -95 914 102 S1086 328 1230 54"/>
+      <path class="flow slow" d="M600 259 C770 63 765 323 914 254 S1086 -128 1230 244"/>
+    </g>
+    <g class="blink"><use xlink:href="#star" x="914" y="102"/><use xlink:href="#star" x="1086" y="225"/></g>
+    <use xlink:href="#star" x="76" y="70"/>
+    <text x="103" y="77" fill="#80eedb" font-family="Consolas,monospace" font-size="20" font-weight="600" letter-spacing="4">DIVDUBTECH</text>
+    <text x="58" y="168" fill="#f5f9ff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="77" letter-spacing="-3.5">Divyanshu Dubey</text>
+    <text x="63" y="227" fill="#c1d4e8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="29" font-weight="500">Python Developer<tspan fill="#6de9ce">  ·  </tspan>Data Science<tspan fill="#6de9ce">  ·  </tspan>Applied AI</text>
+  </g>
+</svg>
