@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 122" width="1200" height="122" role="img" aria-label="View my GitHub activity">
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" x="414" y="11" width="20" height="20">
+      <rect x="3" y="3" width="14" height="14" rx="3" fill="#192f47"/>
+    </pattern>
+    <style>
+      @keyframes follow {
+        0.000% { transform:translate(417px,54px) }
+        0.862% { transform:translate(437px,54px) }
+        1.724% { transform:translate(457px,54px) }
+        2.586% { transform:translate(477px,54px) }
+        3.448% { transform:translate(497px,54px) }
+        4.310% { transform:translate(517px,54px) }
+        5.172% { transform:translate(517px,34px) }
+        6.034% { transform:translate(517px,14px) }
+        6.897% { transform:translate(537px,14px) }
+        7.759% { transform:translate(557px,14px) }
+        8.621% { transform:translate(577px,14px) }
+        9.483% { transform:translate(597px,14px) }
+        10.345% { transform:translate(617px,14px) }
+        11.207% { transform:translate(617px,34px) }
+        12.069% { transform:translate(617px,54px) }
+        12.931% { transform:translate(617px,74px) }
+        13.793% { transform:translate(637px,74px) }
+        14.655% { transform:translate(657px,74px) }
+        15.517% { transform:translate(677px,74px) }
+        16.379% { transform:translate(697px,74px) }
+        17.241% { transform:translate(717px,74px) }
+        18.103% { transform:translate(717px,54px) }
+        18.966% { transform:translate(717px,34px) }
+        19.828% { transform:translate(737px,34px) }
+        20.690% { transform:translate(757px,34px) }
+        21.552% { transform:translate(777px,34px) }
+        22.414% { transform:translate(797px,34px) }
+        23.276% { transform:translate(797px,54px) }
+        24.138% { transform:translate(797px,74px) }
+        25.000% { transform:translate(797px,94px) }
+        25.862% { transform:translate(817px,94px) }
+        26.724% { transform:translate(837px,94px) }
+        27.586% { transform:translate(857px,94px) }
+        28.448% { transform:translate(877px,94px) }
+        29.310% { transform:translate(897px,94px) }
+        30.172% { transform:translate(917px,94px) }
+        31.034% { transform:translate(917px,74px) }
+        31.897% { transform:translate(917px,54px) }
+        32.759% { transform:translate(937px,54px) }
+        33.621% { transform:translate(957px,54px) }
+        34.483% { transform:translate(977px,54px) }
+        35.345% { transform:translate(997px,54px) }
+        36.207% { transform:translate(1017px,54px) }
+        37.069% { transform:translate(1017px,34px) }
+        37.931% { transform:translate(1017px,14px) }
+        38.793% { transform:translate(1037px,14px) }
+        39.655% { transform:translate(1057px,14px) }
+        40.517% { transform:translate(1077px,14px) }
+        41.379% { transform:translate(1097px,14px) }
+        42.241% { transform:translate(1097px,34px) }
+        43.103% { transform:translate(1097px,54px) }
+        43.966% { transform:translate(1097px,74px) }
+        44.828% { transform:translate(1117px,74px) }
+        45.690% { transform:translate(1137px,74px) }
+        46.552% { transform:translate(1157px,74px) }
+        47.414% { transform:translate(1177px,74px) }
+        48.276% { transform:translate(1177px,54px) }
+        49.138% { transform:translate(1177px,34px) }
+        50.000% { transform:translate(1157px,34px) }
+        50.862% { transform:translate(1137px,34px) }
+        51.724% { transform:translate(1137px,54px) }
+        52.586% { transform:translate(1137px,74px) }
+        53.448% { transform:translate(1137px,94px) }
+        54.310% { transform:translate(1117px,94px) }
+        55.172% { transform:translate(1097px,94px) }
+        56.034% { transform:translate(1077px,94px) }
+        56.897% { transform:translate(1057px,94px) }
+        57.759% { transform:translate(1037px,94px) }
+        58.621% { transform:translate(1017px,94px) }
+        59.483% { transform:translate(997px,94px) }
+        60.345% { transform:translate(977px,94px) }
+        61.207% { transform:translate(977px,74px) }
+        62.069% { transform:translate(977px,54px) }
+        62.931% { transform:translate(977px,34px) }
+        63.793% { transform:translate(957px,34px) }
+        64.655% { transform:translate(937px,34px) }
+        65.517% { transform:translate(917px,34px) }
+        66.379% { transform:translate(897px,34px) }
+        67.241% { transform:translate(877px,34px) }
+        68.103% { transform:translate(857px,34px) }
+        68.966% { transform:translate(857px,54px) }
+        69.828% { transform:translate(857px,74px) }
+        70.690% { transform:translate(837px,74px) }
+        71.552% { transform:translate(817px,74px) }
+        72.414% { transform:translate(797px,74px) }
+        73.276% { transform:translate(777px,74px) }
+        74.138% { transform:translate(757px,74px) }
+        75.000% { transform:translate(757px,54px) }
+        75.862% { transform:translate(757px,34px) }
+        76.724% { transform:translate(757px,14px) }
+        77.586% { transform:translate(737px,14px) }
+        78.448% { transform:translate(717px,14px) }
+        79.310% { transform:translate(697px,14px) }
+        80.172% { transform:translate(677px,14px) }
+        81.034% { transform:translate(657px,14px) }
+        81.897% { transform:translate(657px,34px) }
+        82.759% { transform:translate(657px,54px) }
+        83.621% { transform:translate(657px,74px) }
+        84.483% { transform:translate(657px,94px) }
+        85.345% { transform:translate(637px,94px) }
+        86.207% { transform:translate(617px,94px) }
+        87.069% { transform:translate(597px,94px) }
+        87.931% { transform:translate(577px,94px) }
+        88.793% { transform:translate(557px,94px) }
+        89.655% { transform:translate(557px,74px) }
+        90.517% { transform:translate(557px,54px) }
+        91.379% { transform:translate(557px,34px) }
+        92.241% { transform:translate(537px,34px) }
+        93.103% { transform:translate(517px,34px) }
+        93.966% { transform:translate(497px,34px) }
+        94.828% { transform:translate(477px,34px) }
+        95.690% { transform:translate(457px,34px) }
+        96.552% { transform:translate(457px,54px) }
+        97.414% { transform:translate(457px,74px) }
+        98.276% { transform:translate(437px,74px) }
+        99.138% { transform:translate(417px,74px) }
+        100% { transform: translate(417px,54px) }
+      }
+      .trail { animation: follow 15.08s steps(1,end) infinite; }
+      @media (prefers-reduced-motion: reduce) { .trail { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="122" rx="16" fill="#0c192a"/>
+  <path d="M48 45 Q49 59 64 61 Q49 62 48 77 Q46 62 32 61 Q46 59 48 45" fill="#70f1d1"/>
+  <text x="82" y="72" fill="#eef6ff" font-weight="600" font-size="33" font-family="Segoe UI,Arial,sans-serif">GitHub activity</text>
+  <path d="M333 70 l18 -18 M335 52 h16 v16" fill="none" stroke="#75efda" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="414" y="11" width="780" height="100" fill="url(#grid)"/>
+  <rect x="517" y="14" width="14" height="14" rx="3" fill="#158786"/>
+  <rect x="617" y="74" width="14" height="14" rx="3" fill="#3277b7"/>
+  <rect x="717" y="34" width="14" height="14" rx="3" fill="#158786"/>
+  <rect x="797" y="94" width="14" height="14" rx="3" fill="#3277b7"/>
+  <rect x="917" y="54" width="14" height="14" rx="3" fill="#158786"/>
+  <rect x="1017" y="14" width="14" height="14" rx="3" fill="#3277b7"/>
+  <rect x="1097" y="74" width="14" height="14" rx="3" fill="#158786"/>
+  <rect x="1177" y="34" width="14" height="14" rx="3" fill="#3277b7"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#204061" style="animation-delay:-1.43s;transform:translate(597px,14px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#2b598f" style="animation-delay:-1.56s;transform:translate(617px,14px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#3673b6" style="animation-delay:-1.69s;transform:translate(617px,34px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#468ad7" style="animation-delay:-1.82s;transform:translate(617px,54px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#54aded" style="animation-delay:-1.95s;transform:translate(617px,74px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#53d1ec" style="animation-delay:-2.08s;transform:translate(637px,74px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#50e6cc" style="animation-delay:-2.21s;transform:translate(657px,74px)"/>
+  <rect class="trail" width="14" height="14" rx="3" fill="#9affe3" style="animation-delay:-2.34s;transform:translate(677px,74px)"/>
+</svg>
