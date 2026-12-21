@@ -12,6 +12,7 @@
   <a href="https://github.com/DivDubtech"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-19324B?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/divyanshudubey579/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-19324B?style=for-the-badge"></a>
   <a href="https://divdubtech.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-19324B?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://github.com/DivDubtech/DivDubtech/blob/main/Divyanshu_resume_v1%20(2).pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-0C726A?style=for-the-badge&amp;logo=readdotcv&amp;logoColor=white"></a>
   <a href="mailto:DDskn0825@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-19324B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
 
