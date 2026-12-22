@@ -7,11 +7,10 @@
 <sub>継続は力なり &nbsp;—&nbsp; <em>Consistency is strength</em></sub>
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=c9d1d9)]((https://github.com/DivDubtech))&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=c9d1d9)]((https://www.linkedin.com/in/divyanshudubey579/))&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=vercel&logoColor=c9d1d9)]((https://github.com/DivDubtech))&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=c9d1d9)](https://github.com/DivDubtech)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=c9d1d9)](https://www.linkedin.com/in/divyanshudubey579/)&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=vercel&logoColor=c9d1d9)](https://divdubtech.github.io/)&nbsp;
 [![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=c9d1d9)](mailto:dubeydiivyanshu@gmail.com)
-
 </div>
 <br/>
 
